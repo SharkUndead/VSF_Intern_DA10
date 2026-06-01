@@ -1,0 +1,35 @@
+{
+  "id": "string",
+  "hotel_id": "string|null",
+  "faq_id": "string|null",
+  "article_id": "string|null",
+  "source": "string",
+  "type": "hotel | resort | theme_park | faq | article | review",
+  "title": "string",
+  "content": "string",
+  "source_url": "string",
+  "crawled_at": "string",
+  "metadata": {
+    "city": "string",
+    "location": "string",
+    "address": "string|null",
+    "district": "string|null",
+    "province": "string|null",
+    "latitude": "number|null",
+    "longitude": "number|null",
+    "rating": "number|null",
+    "price": "string|null",
+    "amenities": ["string"],
+    "nearby_pois": [
+      {
+        "name": "string",
+        "type": "string",
+        "distance_km": "number|null"
+      }
+    ],
+    "opening_hours": "string|null",
+    "traveler_type": "string|null",
+    "country": "string|null"
+  },
+  "embedding_text": "string"
+}

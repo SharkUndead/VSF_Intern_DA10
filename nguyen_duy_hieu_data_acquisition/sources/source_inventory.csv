@@ -1,0 +1,7 @@
+source,category,priority,target_data,method,status,notes
+Vinpearl Official,hotel_resort,high,"name, location, address, description, amenities, room info, policy, nearby attractions",requests_bs4,planned,"Use first because this is official and relevant"
+VinWonders Official,theme_park,high,"park name, location, opening hours, ticket info, zones, games, shows, restaurants, FAQ",requests_bs4,planned,"Use first for entertainment park knowledge"
+Agoda,reviews,medium,"rating, review title, review text, traveler type, country, stay date",selenium_or_playwright,planned,"Do after official sources because Agoda is dynamic and may block bots"
+Tripadvisor,reviews,medium,"rating, review text, traveler type, visit date",selenium_or_playwright,optional,"Use only if mentor allows third-party reviews"
+Klook,tickets_reviews,medium,"ticket packages, price, inclusion, policy, customer reviews",selenium_or_playwright,optional,"Useful for ticket and attraction data"
+Traveloka,booking_reviews,low,"price, package, rating, review text",selenium_or_playwright,optional,"Backup source"

@@ -1,0 +1,23 @@
+[
+  {
+    "source": "vinwonders",
+    "type": "article",
+    "city": "phu_quoc",
+    "province": "Kien Giang",
+    "url": "https://vinwonders.com/en/vinwonders-phu-quoc/?lang=en"
+  },
+  {
+    "source": "vinwonders",
+    "type": "article",
+    "city": "nha_trang",
+    "province": "Khanh Hoa",
+    "url": "https://vinwonders.com/en/vinwonders-nha-trang/?lang=en"
+  },
+  {
+    "source": "vinwonders",
+    "type": "article",
+    "city": "nam_hoi_an",
+    "province": "Quang Nam",
+    "url": "https://vinwonders.com/en/vinwonders-nam-hoi-an/?lang=en"
+  }
+]
